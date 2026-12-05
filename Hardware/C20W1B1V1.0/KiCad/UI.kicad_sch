@@ -5,6 +5,525 @@
 	(uuid "871d23d5-0bcc-45a6-aa38-074deebb8f9b")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:LED_ABRG"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 9.398 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED_ABRG"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "RGB LED, anode/blue/red/green"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED RGB diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_ABRG_0_0"
+				(text "R"
+					(at -1.905 3.81 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "G"
+					(at -1.905 -1.27 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "B"
+					(at -1.905 -6.35 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "LED_ABRG_0_1"
+				(polyline
+					(pts
+						(xy -1.27 6.35) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 6.35) (xy -1.27 3.81) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy 1.27 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -3.81) (xy -1.27 -6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -2.54 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy 1.27 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 6.35) (xy 0.508 7.874) (xy -0.254 7.874) (xy 0.508 7.874) (xy 0.508 7.112)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.27) (xy 0.508 2.794) (xy -0.254 2.794) (xy 0.508 2.794) (xy 0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -3.81) (xy 0.508 -2.286) (xy -0.254 -2.286) (xy 0.508 -2.286) (xy 0.508 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 6.35) (xy 1.524 7.874) (xy 0.762 7.874) (xy 1.524 7.874) (xy 1.524 7.112)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 1.524 2.794) (xy 0.762 2.794) (xy 1.524 2.794) (xy 1.524 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 1.524 -2.286) (xy 0.762 -2.286) (xy 1.524 -2.286) (xy 1.524 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 6.35) (xy 1.27 3.81) (xy -1.27 5.08) (xy 1.27 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 6.35)
+					(end 1.27 6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 3.81)
+					(end 1.27 6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 1.27)
+					(end 1.27 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 -1.27)
+					(end 1.27 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.81) (xy 1.27 -6.35) (xy -1.27 -5.08) (xy 1.27 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 2.032 -5.08) (xy 2.032 5.08) (xy 1.27 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 2.794 8.382)
+					(end -2.794 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LED_ABRG_1_1"
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "BK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 2.54)
+					(name "RK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "GK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -4777,6 +5296,198 @@
 					(reference "#PWR0156")
 					(unit 1)
 				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 68.58 72.39) (xy 81.28 72.39))
+		(stroke (width 0) (type default))
+		(uuid "1f23baa2-006d-491b-b73c-99a53a0b41cf")
+	)
+	(wire
+		(pts (xy 81.28 72.39) (xy 81.28 71.12))
+		(stroke (width 0) (type default))
+		(uuid "5f10c3ad-602d-477a-95df-06d417d10b7a")
+	)
+	(wire
+		(pts (xy 81.28 71.12) (xy 93.98 71.12))
+		(stroke (width 0) (type default))
+		(uuid "68cf4686-b3f4-492a-a72f-465f6405a80a")
+	)
+	(wire
+		(pts (xy 68.58 74.93) (xy 81.28 74.93))
+		(stroke (width 0) (type default))
+		(uuid "6a14f51d-8e26-4015-a56e-652ad177e3cf")
+	)
+	(wire
+		(pts (xy 81.28 74.93) (xy 81.28 76.2))
+		(stroke (width 0) (type default))
+		(uuid "25b23724-5889-46c2-850b-314414e7f089")
+	)
+	(wire
+		(pts (xy 81.28 76.2) (xy 93.98 76.2))
+		(stroke (width 0) (type default))
+		(uuid "8d0c60d5-2078-4090-9d7e-02fde4549fd5")
+	)
+	(wire
+		(pts (xy 68.58 77.47) (xy 78.74 77.47))
+		(stroke (width 0) (type default))
+		(uuid "00807b29-c0cd-418a-9302-cdc1eef013db")
+	)
+	(wire
+		(pts (xy 78.74 77.47) (xy 78.74 81.28))
+		(stroke (width 0) (type default))
+		(uuid "e1886e0e-19f1-48ec-bfb8-ac93cd3aa390")
+	)
+	(wire
+		(pts (xy 78.74 81.28) (xy 93.98 81.28))
+		(stroke (width 0) (type default))
+		(uuid "51529301-ee49-4583-9558-ad96a2c71cc3")
+	)
+	(wire
+		(pts (xy 104.14 76.2) (xy 111.76 76.2))
+		(stroke (width 0) (type default))
+		(uuid "2b6b931c-2cfd-4a56-82bc-879b3f830396")
+	)
+	(symbol
+		(lib_id "Device:LED_ABRG")
+		(at 99.06 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6fea2f62-9bfc-4e3d-9077-3b722b140fc2")
+		(property "Reference" "D1" (at 99.06 87.63 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "150141M173100" (at 99.06 90.17 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "LED_SMD:LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100" (at 99.06 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/150141M173100.pdf" (at 99.06 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Wuerth Elektronik WL-SFTW RGB LED, common anode" (at 99.06 76.2 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "5c6f9b86-6b69-4366-94ea-17fc9a5c03f0"))
+		(pin "2" (uuid "15c40935-14e4-4e06-afa2-c9aba447aff5"))
+		(pin "3" (uuid "fc4c4e81-63c7-4472-8533-80495e9dd367"))
+		(pin "4" (uuid "4771a9aa-3f1f-4c42-adb1-18285872bff5"))
+		(instances
+			(project "C20W1B1V1.0"
+				(path "/5273acc1-5b67-4ecd-be01-b2cf72eb5a77/064087dd-3b48-4b2f-988b-86d67894d702" (reference "D1") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 111.76 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c1152c6b-2c38-4c1b-b6b6-c86e2ddd190b")
+		(property "Reference" "#PWR0200" (at 111.76 80.01 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "+5V" (at 111.76 71.12 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "4043f323-5255-4a01-980f-05229692b07d"))
+		(instances
+			(project "C20W1B1V1.0"
+				(path "/5273acc1-5b67-4ecd-be01-b2cf72eb5a77/064087dd-3b48-4b2f-988b-86d67894d702" (reference "#PWR0200") (unit 1))
+			)
+		)
+	)
+	(wire
+		(pts (xy 68.58 80.01) (xy 76.2 80.01))
+		(stroke (width 0) (type default))
+		(uuid "c621ec26-e2a6-4040-9a7e-c62290f0d8bf")
+	)
+	(wire
+		(pts (xy 76.2 80.01) (xy 76.2 100.33))
+		(stroke (width 0) (type default))
+		(uuid "18d6cc87-12dd-4555-9b0a-20d93245f001")
+	)
+	(wire
+		(pts (xy 76.2 100.33) (xy 93.98 100.33))
+		(stroke (width 0) (type default))
+		(uuid "937daa3b-9f11-4b7a-af36-71d7541770c6")
+	)
+	(wire
+		(pts (xy 68.58 82.55) (xy 73.66 82.55))
+		(stroke (width 0) (type default))
+		(uuid "9361b77e-7b1a-417f-8d83-b1568050ecb5")
+	)
+	(wire
+		(pts (xy 73.66 82.55) (xy 73.66 105.41))
+		(stroke (width 0) (type default))
+		(uuid "18d5f00f-d5a0-4b2c-b7c3-20e52862666c")
+	)
+	(wire
+		(pts (xy 73.66 105.41) (xy 93.98 105.41))
+		(stroke (width 0) (type default))
+		(uuid "42347078-5704-421a-8a13-76ff1e8dd849")
+	)
+	(wire
+		(pts (xy 68.58 85.09) (xy 71.12 85.09))
+		(stroke (width 0) (type default))
+		(uuid "d1658e67-5b54-40c1-9a14-14022e7c0016")
+	)
+	(wire
+		(pts (xy 71.12 85.09) (xy 71.12 110.49))
+		(stroke (width 0) (type default))
+		(uuid "7e93f34d-0607-4a01-ac8d-0f38b087ecb5")
+	)
+	(wire
+		(pts (xy 71.12 110.49) (xy 93.98 110.49))
+		(stroke (width 0) (type default))
+		(uuid "fffa9488-4c65-484f-8164-56d368a806b4")
+	)
+	(wire
+		(pts (xy 104.14 105.41) (xy 111.76 105.41))
+		(stroke (width 0) (type default))
+		(uuid "1c5531e5-e736-4e62-974a-89e79a09d7d7")
+	)
+	(symbol
+		(lib_id "Device:LED_ABRG")
+		(at 99.06 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35b4f88a-0a97-401e-8d7f-87dd0a71a9ce")
+		(property "Reference" "D2" (at 99.06 116.84 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "150141M173100" (at 99.06 119.38 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "LED_SMD:LED_RGB_Wuerth-PLCC4_3.2x2.8mm_150141M173100" (at 99.06 105.41 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/150141M173100.pdf" (at 99.06 105.41 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Wuerth Elektronik WL-SFTW RGB LED, common anode" (at 99.06 105.41 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "7d38cf7e-21ee-40af-91cf-a4ff0a97e765"))
+		(pin "2" (uuid "4d624e50-81c8-4dba-9afb-b94ebc111975"))
+		(pin "3" (uuid "efaf5353-218d-4197-a904-223a5790606b"))
+		(pin "4" (uuid "50f5eb25-d3c3-49a2-a5ab-b4d68f8796d4"))
+		(instances
+			(project "C20W1B1V1.0"
+				(path "/5273acc1-5b67-4ecd-be01-b2cf72eb5a77/064087dd-3b48-4b2f-988b-86d67894d702" (reference "D2") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 111.76 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecd68f88-91b1-4311-a036-9ae03bfb37e5")
+		(property "Reference" "#PWR0201" (at 111.76 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "+5V" (at 111.76 100.33 0) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0a675dc6-d5cb-48ee-a2ea-e6d962d3047d"))
+		(instances
+			(project "C20W1B1V1.0"
+				(path "/5273acc1-5b67-4ecd-be01-b2cf72eb5a77/064087dd-3b48-4b2f-988b-86d67894d702" (reference "#PWR0201") (unit 1))
 			)
 		)
 	)
